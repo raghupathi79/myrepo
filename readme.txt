@@ -1,0 +1,1 @@
+hello this is my file to know the working mech of GitHub from windows
